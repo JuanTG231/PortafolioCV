@@ -1,0 +1,58 @@
+[
+  {
+    "title": "To-Do App (React)",
+    "description": "Gestión de tareas con estado y persistencia en localStorage.",
+    "stack": ["React", "Tailwind"],
+    "demo": "https://todo-jesus.vercel.app",
+    "repo": "https://github.com/jesus/todo-react",
+    "image": "/img/todo.png"
+  },
+  {
+    "title": "CRUD Posts (React + REST)",
+    "description": "Listado, creación, edición y eliminación contra API JSONPlaceholder.",
+    "stack": ["React", "Axios", "React Router"],
+    "demo": "https://crud-jesus.vercel.app",
+    "repo": "https://github.com/jesus/crud-react",
+    "image": "/img/crud.png"
+  },
+  {
+    "title": "app3 (React + REST)",
+    "description": "Listado, creación, edición y eliminación contra API JSONPlaceholder.",
+    "stack": ["React", "Axios", "React Router"],
+    "demo": "https://crud-jesus.vercel.app",
+    "repo": "https://github.com/jesus/crud-react",
+    "image": "/img/crud.png"
+  },
+  {
+    "title": "app3 (React + REST)",
+    "description": "Listado, creación, edición y eliminación contra API JSONPlaceholder.",
+    "stack": ["React", "Axios", "React Router"],
+    "demo": "https://crud-jesus.vercel.app",
+    "repo": "https://github.com/jesus/crud-react",
+    "image": "/img/crud.png"
+  },
+  {
+    "title": "app3 (React + REST)",
+    "description": "Listado, creación, edición y eliminación contra API JSONPlaceholder.",
+    "stack": ["React", "Axios", "React Router"],
+    "demo": "https://crud-jesus.vercel.app",
+    "repo": "https://github.com/jesus/crud-react",
+    "image": "/img/crud.png"
+  },
+  {
+    "title": "app3 (React + REST)",
+    "description": "Listado, creación, edición y eliminación contra API JSONPlaceholder.",
+    "stack": ["React", "Axios", "React Router"],
+    "demo": "https://crud-jesus.vercel.app",
+    "repo": "https://github.com/jesus/crud-react",
+    "image": "/img/crud.png"
+  },
+  {
+    "title": "app3 (React + REST)",
+    "description": "Listado, creación, edición y eliminación contra API JSONPlaceholder.",
+    "stack": ["React", "Axios", "React Router"],
+    "demo": "https://crud-jesus.vercel.app",
+    "repo": "https://github.com/jesus/crud-react",
+    "image": "/img/crud.png"
+  }
+]
