@@ -28,7 +28,7 @@ const variants = {
   },
   grad: {
     section: "bg-gradient-to-br from-blue-50 to-indigo-100 text-neutral-900",
-    container: "py-20 md:py-28",
+    container: "py-10 md:py-18",
   },
 }
 

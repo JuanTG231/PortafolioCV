@@ -4,6 +4,7 @@ import viteLogo from '/vite.svg'
 import Navbar from "./components/Navbar"
 import Hero from "./components/Hero"
 import Section from "./components/Section"
+import ContactForm from "./components/ContactForm"
 import Footer from "./components/Footer"
 import WaveDivider from './components/WaveDivider'
 import { techs } from "./data/techs";
@@ -80,16 +81,8 @@ export default function App() {
 
       {/* CONTACTO — Degradado suave, corte superior desde azul oscuro */}
       <Section id="contact" title="Contacto" variant="grad" withTopCut>
-        <p className="max-w-2xl mb-6">
-          ¿Hablamos? Puedes contactarme por correo o redes — respondo rápido.
-        </p>
-        {/* Aquí pondrás tu formulario luego */}
-        <a
-          href="mailto:tucorreo@ejemplo.com"
-          className="inline-block rounded-xl border px-4 py-2 hover:-translate-y-0.5 hover:shadow-lg transition"
-        >
-          Enviar correo
-        </a>
+          <ContactForm/>
+
       </Section>
 
       {/* FOOTER — negro (mantén tu componente actual) */}

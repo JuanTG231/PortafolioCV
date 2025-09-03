@@ -5,7 +5,7 @@ export default function Footer() {
       <p className="text-sm mt-2">
         Sígueme en redes:{" "}
         <a
-          href="https://twitter.com/tuusuario"
+          href="https://www.linkedin.com/in/juan-jos%C3%A9-torres-grimaldo-aa773a21b/"
           target="_blank"
           rel="noreferrer"
           className="text-blue-400 hover:underline"
@@ -14,7 +14,7 @@ export default function Footer() {
         </a>{" "}
         •{" "}
         <a
-          href="https://github.com/tuusuario"
+          href="https://github.com/JuanTG231"
           target="_blank"
           rel="noreferrer"
           className="text-blue-400 hover:underline"
